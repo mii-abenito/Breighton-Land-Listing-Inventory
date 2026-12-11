@@ -228,7 +228,7 @@
     },
     "CE13-01105": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "148 sqm",
       "Floor Area": "104 sqm",
@@ -503,7 +503,7 @@
     },
     "CE13-0316": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "131 sqm",
       "Floor Area": "104 sqm",
@@ -628,7 +628,7 @@
     },
     "CH4-0901": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "102 sqm",
       "Floor Area": "60 sqm",
@@ -903,7 +903,7 @@
     },
     "CE9-2002": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "Lot Only",
       "Lot Area": "97 sqm",
       "Floor Area": "0 sqm",
@@ -1728,7 +1728,7 @@
     },
     "CE11-0704": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "50 sqm",
       "Floor Area": "60 sqm",
@@ -2278,7 +2278,7 @@
     },
     "CE13-0155": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "122 sqm",
       "Floor Area": "52 sqm",
@@ -2378,7 +2378,7 @@
     },
     "CV2-0805_06": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "104 sqm",
       "Floor Area": "104 sqm",
@@ -2828,7 +2828,7 @@
     },
     "CE9-2003": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "Lot Only",
       "Lot Area": "94 sqm",
       "Floor Area": "0 sqm",
@@ -3003,7 +3003,7 @@
     },
     "CE9-2401": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "214 sqm",
       "Floor Area": "72 sqm",
@@ -3103,7 +3103,7 @@
     },
     "CE9-2001": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "Lot Only",
       "Lot Area": "144 sqm",
       "Floor Area": "0 sqm",
@@ -3328,7 +3328,7 @@
     },
     "CE11-0401": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "88 sqm",
       "Floor Area": "60 sqm",
@@ -3453,7 +3453,7 @@
     },
     "CH5-1219": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "88 sqm",
       "Floor Area": "104 sqm",
@@ -4428,7 +4428,7 @@
     },
     "CV2-0107_08": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "112 sqm",
       "Floor Area": "104 sqm",
@@ -5378,5 +5378,5 @@
     }
   },
   "count": 215,
-  "last_updated": "2026-12-04T01:00:58.219Z"
+  "last_updated": "2026-12-11T01:00:59.330Z"
 }
