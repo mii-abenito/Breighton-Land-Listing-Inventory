@@ -1203,7 +1203,7 @@
     },
     "BF1-0435": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "110 sqm",
       "Floor Area": "103.42 sqm",
@@ -3628,7 +3628,7 @@
     },
     "BF1-0139": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "165.5 sqm",
       "Floor Area": "110 sqm",
@@ -5253,7 +5253,7 @@
     },
     "BF1-0129": {
       "Unit Status": "SOLD",
-      "Ticket Status": "266928991",
+      "Ticket Status": "266928995",
       "Product Type": "RFO",
       "Lot Area": "165.5 sqm",
       "Floor Area": "110 sqm",
@@ -6778,5 +6778,5 @@
     }
   },
   "count": 271,
-  "last_updated": "2026-12-04T01:00:51.859Z"
+  "last_updated": "2026-12-11T01:00:52.544Z"
 }
